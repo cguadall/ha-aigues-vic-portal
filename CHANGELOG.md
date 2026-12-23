@@ -1,5 +1,9 @@
 # Registre de canvis
 
+## 0.3.3 (2026-12-24)
+
+- S'ha indicat Espanya com a país de la integració a les metadades de HACS.
+
 ## 0.3.2 (2026-12-23)
 
 - S'han afegit la categoria d'aigua i la connectivitat al núvol al manifest.

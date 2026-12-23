@@ -5,7 +5,7 @@
 Integració custom, independent i no oficial per consultar consums d'aigua
 d'Aigües Vic (AVSA) des de la seva [oficina virtual](https://oficina.aiguesvic.com).
 
-## Estat: versió 0.3.2
+## Estat: versió 0.3.3
 
 La integració s'ha provat amb el portal real en una instal·lació de Home
 Assistant. El 23 de desembre de 2026, l'historial conservat mostrava

@@ -5,7 +5,7 @@
 An independent, unofficial custom integration for water consumption data from
 the Aigües Vic (AVSA) [customer portal](https://oficina.aiguesvic.com).
 
-## Status: version 0.3.2
+## Status: version 0.3.3
 
 The integration has been tested with the real portal in a Home Assistant
 installation. On December 23, 2026, the retained history showed successful daily

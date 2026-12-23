@@ -34,7 +34,7 @@ def test_manifest() -> None:
     assert manifest["issue_tracker"] == f"{repository}/issues"
     assert manifest["integration_type"] == "service"
     assert manifest["iot_class"] == "cloud_polling"
-    assert manifest["version"] == "0.3.2"
+    assert manifest["version"] == "0.3.3"
     assert manifest["config_flow"] is True
     assert manifest["dependencies"] == ["recorder"]
     assert manifest["requirements"] == []
@@ -48,6 +48,7 @@ def test_hacs_metadata() -> None:
     manifest = json.loads((COMPONENT / "manifest.json").read_text(encoding="utf-8"))
 
     assert hacs["name"] == manifest["name"]
+    assert hacs["country"] == "ES"
     assert hacs["homeassistant"] == "2026.10.0"
     assert not hacs.get("content_in_root", False)
 
