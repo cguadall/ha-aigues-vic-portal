@@ -1,5 +1,11 @@
 # Registre de canvis
 
+## 0.3.2 (2026-12-23)
+
+- S'han afegit la categoria d'aigua i la connectivitat al núvol al manifest.
+- S'han actualitzat les instruccions d'instal·lació per al Marketplace i HACS.
+- S'ha documentat la comprovació de la integració amb el portal real.
+
 ## 0.3.1 (2026-11-03)
 
 ### Millores i Recursos de Marca

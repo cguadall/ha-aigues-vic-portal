@@ -13,11 +13,9 @@ This checklist guides verification of the Aigües de Vic integration in a real H
 
 Choose one of the two options:
 
-- [ ] **Option A (HACS - Recommended):**
-  1. In Home Assistant, open **HACS → Integrations**.
-  2. In the three dots menu (⋮), select **Custom repositories**.
-  3. Add `https://github.com/cguadall/ha-aigues-vic-portal` with the **Integration** category.
-  4. Search for "Aigües Vic", install version **v0.3.1**, and restart Home Assistant.
+- [ ] **Option A (Marketplace / HACS - Recommended):**
+  1. Open the link in the [README](../README.en.md#installation) and accept adding the custom repository.
+  2. Search for "Aigües Vic", install version **v0.3.2**, and restart Home Assistant if prompted.
 - [ ] **Option B (Manual):**
   1. Copy `custom_components/aigues_vic/` into your Home Assistant `config/custom_components/` directory.
   2. Restart Home Assistant.

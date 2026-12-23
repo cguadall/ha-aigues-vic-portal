@@ -13,11 +13,9 @@ Aquesta llista de verificació permet comprovar el funcionament de la integraci�
 
 Tria una de les dues opcions:
 
-- [ ] **Opció A (HACS - Recomanada):**
-  1. A Home Assistant, obre **HACS → Integracions**.
-  2. Al menú de tres punts (⋮), selecciona **Repositoris personalitzats**.
-  3. Afegeix `https://github.com/cguadall/ha-aigues-vic-portal` amb la categoria **Integration**.
-  4. Cerca «Aigües Vic», instal·la la versió **v0.3.1** i reinicia Home Assistant.
+- [ ] **Opció A (Marketplace / HACS - Recomanada):**
+  1. Obre l'enllaç del [README](../README.md#instal·lació) i accepta afegir el repositori personalitzat.
+  2. Cerca «Aigües Vic», instal·la la versió **v0.3.2** i reinicia Home Assistant si t'ho demana.
 - [ ] **Opció B (Manual):**
   1. Copia la carpeta `custom_components/aigues_vic/` a la carpeta `config/custom_components/` de Home Assistant.
   2. Reinicia Home Assistant.

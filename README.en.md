@@ -5,14 +5,14 @@
 An independent, unofficial custom integration for water consumption data from
 the Aigües Vic (AVSA) [customer portal](https://oficina.aiguesvic.com).
 
-## Status: version 0.3.1, not yet validated against the real portal
+## Status: version 0.3.2
 
-The integration is implemented and tested against a simulated portal built from
-captures of the new Aigües de Vic REST API, but it has not yet been validated
-against the real portal on a live Home Assistant installation. JWT authentication
-flows (sign-in and token refresh), contract listings, and hourly/daily
-consumption retrieval have been verified against HAR captures of the new portal.
-See [docs/user-steps.en.md](docs/user-steps.en.md) for remaining validation steps.
+The integration has been tested with the real portal in a Home Assistant
+installation. On December 23, 2026, the retained history showed successful daily
+imports from December 13 to 23, with no error states recorded in that period.
+This does not guarantee that every feature or account works. Tests also use a
+simulated portal; see [docs/user-steps.en.md](docs/user-steps.en.md) to validate
+your own installation.
 
 ## Features
 
@@ -65,18 +65,26 @@ See [docs/user-steps.en.md](docs/user-steps.en.md) for remaining validation step
 Payments, contract changes and submitting readings are out of scope.
 The portal may change without notice; AVSA does not guarantee compatibility.
 
-## Installation
-
 Requires Home Assistant **2026.10.0** or later with `recorder` enabled (the
 default).
 
-- **HACS (custom repository):** in HACS, go to *Integrations*, click the top right three-dot menu, and select *Custom repositories*. Add
-  `https://github.com/cguadall/ha-aigues-vic-portal` as a custom repository of
-  type *Integration*, search for «Aigües Vic», install it, and restart Home Assistant.
+<!-- ha-marketplace:exclude-start -->
+## Installation
+
+- **Marketplace / HACS (custom repository):** open the link below and accept
+  adding the custom repository. The link opens Marketplace from Home Assistant
+  2026.11 onwards and HACS on earlier versions:
+
+  [![Open the repository in Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=cguadall&repository=ha-aigues-vic-portal&category=integration)
+
+  Alternatively, add `https://github.com/cguadall/ha-aigues-vic-portal` as a
+  custom repository of type *Integration*. Search for «Aigües Vic» and install
+  it. Restart Home Assistant if prompted.
 - **Manual:** copy `custom_components/aigues_vic/` into the
   `custom_components/` folder of your Home Assistant configuration and restart.
   For Docker Compose (e.g. on a Raspberry Pi), see
   [docs/deployment-docker.en.md](docs/deployment-docker.en.md).
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 

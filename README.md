@@ -5,15 +5,14 @@
 Integració custom, independent i no oficial per consultar consums d'aigua
 d'Aigües Vic (AVSA) des de la seva [oficina virtual](https://oficina.aiguesvic.com).
 
-## Estat: versió 0.3.1, pendent de validar amb el portal real
+## Estat: versió 0.3.2
 
-La integració està implementada i provada contra un portal simulat construït a
-partir de captures de la nova API REST d'Aigües de Vic, però encara està
-pendent de validar amb el portal real en una instal·lació de Home Assistant.
-Els fluxos d'autenticació JWT (login i refresc de tokens), llistat de contractes
-i obtenció de consums horaris i diaris s'han contrastat amb captures HAR del
-nou portal. Consulta [docs/user-steps.md](docs/user-steps.md) per a les proves
-pendents.
+La integració s'ha provat amb el portal real en una instal·lació de Home
+Assistant. El 23 de desembre de 2026, l'historial conservat mostrava
+importacions diàries correctes del 13 al 23 de desembre, sense estats d'error
+registrats en aquest període. Això no garanteix el funcionament de totes les
+funcions ni de tots els comptes. També hi ha proves amb un portal simulat;
+consulta [docs/user-steps.md](docs/user-steps.md) per validar la teva instal·lació.
 
 ## Funcionalitats
 
@@ -70,18 +69,27 @@ pendents.
 No es preveuen pagaments, modificació de contractes ni enviament de lectures.
 El portal podria canviar sense avís; la compatibilitat no està garantida per AVSA.
 
-## Instal·lació
-
 Requereix Home Assistant **2026.10.0** o posterior i el `recorder` actiu (ho
 està per defecte).
 
-- **HACS (repositori personalitzat):** a HACS, ves a *Integracions*, fes clic al menú de tres punts (a dalt a la dreta) i tria *Repositoris personalitzats*. Afegeix
+<!-- ha-marketplace:exclude-start -->
+## Instal·lació
+
+- **Marketplace / HACS (repositori personalitzat):** obre l'enllaç següent i
+  accepta afegir el repositori personalitzat. L'enllaç obre el Marketplace a
+  partir de Home Assistant 2026.11 i HACS en versions anteriors:
+
+  [![Obre el repositori a Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=cguadall&repository=ha-aigues-vic-portal&category=integration)
+
+  També pots afegir manualment
   `https://github.com/cguadall/ha-aigues-vic-portal` com a repositori
-  personalitzat de tipus *Integration*, cerca «Aigües Vic», instal·la'l i reinicia Home Assistant.
+  personalitzat de tipus *Integration*. Cerca «Aigües Vic» i instal·la'l.
+  Reinicia Home Assistant si t'ho demana.
 - **Manual:** copia `custom_components/aigues_vic/` dins de la carpeta
   `custom_components/` de la configuració de Home Assistant i reinicia.
   Per a Docker Compose (p. ex. en una Raspberry Pi), vegeu
   [docs/deployment-docker.md](docs/deployment-docker.md).
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuració
 

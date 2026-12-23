@@ -1,10 +1,16 @@
 {
   "domain": "aigues_vic",
   "name": "Aigües Vic",
+  "categories": [
+    "water.meters_leak_detection"
+  ],
   "codeowners": [
     "@cguadall"
   ],
   "config_flow": true,
+  "connectivity": [
+    "cloud"
+  ],
   "dependencies": [
     "recorder"
   ],
@@ -13,5 +19,5 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/cguadall/ha-aigues-vic-portal/issues",
   "requirements": [],
-  "version": "0.3.1"
+  "version": "0.3.2"
 }

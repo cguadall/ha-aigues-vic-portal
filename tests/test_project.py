@@ -34,7 +34,7 @@ def test_manifest() -> None:
     assert manifest["issue_tracker"] == f"{repository}/issues"
     assert manifest["integration_type"] == "service"
     assert manifest["iot_class"] == "cloud_polling"
-    assert manifest["version"] == "0.3.1"
+    assert manifest["version"] == "0.3.2"
     assert manifest["config_flow"] is True
     assert manifest["dependencies"] == ["recorder"]
     assert manifest["requirements"] == []
@@ -59,8 +59,8 @@ def test_documentation_and_license() -> None:
 
     assert "(README.en.md)" in catalan
     assert "(README.md)" in english
-    assert "pendent de validar amb el portal real" in catalan
-    assert "not yet validated against the real portal" in english
+    assert "provat amb el portal real" in catalan
+    assert "tested with the real portal" in english
     for text in (catalan, english):
         assert "aigues_vic:water_" in text
     assert (ROOT / "LICENSE").read_text(encoding="utf-8").startswith("MIT License")
