@@ -1,5 +1,9 @@
 # Registre de canvis
 
+## 0.3.4 (2026-12-24)
+
+- S'han eliminat imatges de marca duplicades que Home Assistant ja substitueix automàticament.
+
 ## 0.3.3 (2026-12-24)
 
 - S'ha indicat Espanya com a país de la integració a les metadades de HACS.

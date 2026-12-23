@@ -15,7 +15,7 @@ Choose one of the two options:
 
 - [ ] **Option A (Marketplace / HACS - Recommended):**
   1. Open the link in the [README](../README.en.md#installation) and accept adding the custom repository.
-  2. Search for "Aigües Vic", install version **v0.3.3**, and restart Home Assistant if prompted.
+  2. Search for "Aigües Vic", install version **v0.3.4**, and restart Home Assistant if prompted.
 - [ ] **Option B (Manual):**
   1. Copy `custom_components/aigues_vic/` into your Home Assistant `config/custom_components/` directory.
   2. Restart Home Assistant.
