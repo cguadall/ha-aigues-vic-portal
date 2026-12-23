@@ -5,6 +5,7 @@
 - S'han afegit la categoria d'aigua i la connectivitat al núvol al manifest.
 - S'han actualitzat les instruccions d'instal·lació per al Marketplace i HACS.
 - S'ha documentat la comprovació de la integració amb el portal real.
+- S'ha fixat una dependència de les proves per mantenir la compatibilitat de la CI.
 
 ## 0.3.1 (2026-11-03)
 
